@@ -1,0 +1,53 @@
+
+Topics:
+
+0. Any questions for Me
+
+1. internet
+  1. What is internet
+  2. how exactly things work in internet
+  3. different types request in internet
+  4. status codes 1xx, 2xx, 3xx, 4xx, 5xx
+  5. http & https
+
+30mins or 40mins
+
+2. Table <table>
+  1. Header
+    <thead>
+  2. Body 
+    <tbody>
+  3. Table Row
+    <tr>
+  4. Header of group cells
+    <th>
+  5. Table Cell
+    <td>
+
+3. Inputs & forms
+  wide range input elements are available - https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input
+  Form is wrapping component which gives a control on the values input elements
+
+  Points to Note:
+    1. label for
+    2. important attribute like value, id, name are must
+    3. know about optional attributes like required, readonly, disabled
+    4. Grouping of inputs like checkbox, radio, select drop down
+
+Next Session:
+4. Positioning in CSS
+  1. static
+  2. relative
+  3. absolute
+  4. fixed
+  5. sticky
+
+
+Task:
+
+  Create an new Fresh ATS friendly resume which portrays You AI applied 
+  practioner with Knowledge Full-Stack Web/Simple Mobile App development
+
+  Job Tracker Link: https://docs.google.com/spreadsheets/d/1m-R_DdwrAd8fBkF4_DjKo3mzR7xCPtpXvI1WD6NJbp4/edit?usp=sharing
+
+

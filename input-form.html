@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Input Form</title>
+  </head>
+  <body>
+    <h1>Input Form</h1>
+    <form>
+      <label for="text">Text Input:</label>
+      <input
+        type="text"
+        id="text"
+        name="text"
+        required
+        maxlength="12"
+      /><br /><br />
+
+      <label for="email">Email Input:</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        value="sanjay@gmail.com"
+        readonly
+      /><br /><br />
+
+      <label for="url">URL:</label>
+      <input
+        type="url"
+        id="url"
+        name="internet-url"
+        value="https://sanjay.com"
+        disabled
+      /><br /><br />
+
+      <label for="password">Password Input:</label>
+      <input type="password" id="password" name="password" /><br /><br />
+
+      <label for="number">Number Input:</label>
+      <input type="number" id="number" name="number" max="9" /><br /><br />
+
+      <label for="date">Date Input:</label>
+      <input type="date" id="date" name="date" /><br /><br />
+
+      <label for="">Select All Applicable:</label>
+
+      <input type="checkbox" id="aadhar" name="id-proofs" />
+      <lable for="aadhar">Aadhar</lable><br /><br />
+      <input type="checkbox" id="pan" name="id-proofs" />
+      <lable for="pan">Pan</lable><br /><br />
+      <input type="checkbox" id="driving-license" name="id-proofs" />
+      <lable for="driving-license">Driving License</lable><br /><br />
+
+      <label for="sex">Sex</label>
+      <div id="sex">
+        <input type="radio" id="male" name="sex" value="male" /> Male
+        <input type="radio" id="female" name="sex" value="female" checked />
+        Female<br /><br />
+        <input type="radio" id="others" name="sex" value="others" />
+        Others<br /><br />
+      </div>
+
+      <label for="state">Select State:</label>
+      <select id="state" name="state" value="kl">
+        <option value="tn">Tamil Nadu</option>
+        <option value="ka">Karnataka</option>
+        <option value="ts">Telangana</option>
+        <option value="kl" selected>Kerala</option></select
+      ><br /><br />
+
+      <label for="textarea">Textarea:</label>
+      <textarea id="textarea" name="textarea" rows="4" cols="50"></textarea
+      ><br /><br />
+
+      <input type="submit" value="Submit" />
+    </form>
+  </body>
+</html>
